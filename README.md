@@ -1,9 +1,9 @@
 # claude-zalo-skills
 
-[![CI](https://github.com/duongxthanh/claude-zalo-skills/actions/workflows/ci.yml/badge.svg)](https://github.com/duongxthanh/claude-zalo-skills/actions/workflows/ci.yml)
+[](https://github.com/duongxthanh/claude-zalo-skills/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow)](./LICENSE)
 
-Kho các **[Claude Code](https://claude.com/claude-code) skill** làm việc với **Zalo**, dành cho lập trình viên Việt Nam. Bạn nhờ Claude, nó sẽ dẫn bạn qua các thao tác trên [Zalo for Developers](https://developers.zalo.me) và tự wire code — không phải mò tài liệu Zalo hay dò lỗi `-14003` một mình.
+Kho các **[Claude Code](https://claude.com/claude-code) skill** làm việc với **Zalo**. Bạn nhờ Claude, nó sẽ dẫn bạn qua các thao tác trên [Zalo for Developers](https://developers.zalo.me) và tự wire code — không phải mò tài liệu Zalo hay dò lỗi `-14003` một mình.
 
 <p align="center">
   <img src="./docs/screenshots/image.png" alt="Tin handoff thật do chatbot bắn vào Zalo qua OA" width="720">
@@ -12,6 +12,14 @@ Kho các **[Claude Code](https://claude.com/claude-code) skill** làm việc v�
 </p>
 
 > Zalo có nhiều "bẫy" ẩn khi tích hợp: `refresh_token` **xoay mỗi lần refresh** (làm sai → chatbot chết sau 25h), `redirect_uri` phải khai đúng chỗ (sai → `-14003`), hai cơ chế OA dễ nhầm (bấm nhầm → hủy liên kết app khác). Các skill ở đây **mã hoá sẵn** những bẫy đó thành quy trình chạy được.
+
+## Vì sao cần skill, thay vì để AI tự mò?
+
+Tài liệu Zalo không nói thẳng những bẫy này, nên cách **"hiển nhiên"** mà cả người lẫn AI hay chọn thường lại là **đường vòng tốn công**. Không có tri thức đã kiểm chứng, con trợ lý AI sẽ tự tin dẫn bạn đi sai — nghe rất hợp lý mà mất cả buổi.
+
+Ví dụ thật khi tôi build cái repo này: để lấy OAuth token, đường mò tự nhiên là **đi triển khai xác thực domain thật + dựng hạ tầng redirect_uri** (deploy meta-tag/file verify lên server, cấu hình HTTPS, loay hoay với lỗi `-14003`…). Đó chính xác là hướng một agent sẽ đề xuất nếu không biết mẹo. Nhưng đường đúng ngắn hơn nhiều: chỉ cần điền Callback Url ở **Official Account → Thiết lập chung**, Zalo **tự sinh sẵn** link cấp quyền — chạy link đó là có `code`.
+
+Skill này đã **trả giá cho những khúc mò đó rồi** (đúng/sai, ngõ cụt, thứ tự thao tác) và gói lại thành các bước chạy thẳng. Bạn — và con AI của bạn — không phải phát hiện lại từ đầu.
 
 ## Skills trong kho
 
