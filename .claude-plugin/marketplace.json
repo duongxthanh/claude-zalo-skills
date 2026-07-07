@@ -1,0 +1,19 @@
+{
+  "name": "claude-zalo-skills",
+  "description": "Kho (marketplace) chứa các Claude Code skill làm việc với Zalo cho lập trình viên Việt Nam.",
+  "owner": {
+    "name": "Thanh Duong",
+    "url": "https://github.com/duongxthanh"
+  },
+  "plugins": [
+    {
+      "name": "zalo-oa-chatbot",
+      "description": "Tích hợp Zalo Official Account vào chatbot: tạo app riêng, cấp quyền OA, đổi OAuth code lấy token, wire token-manager tự xoay refresh_token để gửi tin handoff/CSKH.",
+      "author": {
+        "name": "Thanh Duong"
+      },
+      "category": "productivity",
+      "source": "."
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+# Không bao giờ commit secret thật. File `.example` VẪN được track.
+**/.zalo-config
+__pycache__/
+*.pyc
+.DS_Store

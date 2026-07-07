@@ -1,0 +1,19 @@
+{
+  "name": "zalo-oa-chatbot",
+  "description": "Claude Code skill tích hợp Zalo Official Account vào chatbot: tạo app Zalo riêng, cấp quyền OA, đổi OAuth code lấy token, và wire token-manager tự xoay refresh_token (chống crash sau ~25h) để gửi tin handoff/CSKH.",
+  "version": "0.1.0",
+  "author": "Thanh Duong",
+  "homepage": "https://github.com/duongxthanh/claude-zalo-skills",
+  "license": "MIT",
+  "keywords": [
+    "zalo",
+    "zalo-oa",
+    "official-account",
+    "chatbot",
+    "handoff",
+    "oauth",
+    "refresh-token",
+    "vietnam",
+    "skill"
+  ]
+}

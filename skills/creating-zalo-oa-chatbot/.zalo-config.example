@@ -1,0 +1,14 @@
+# Copy file này thành `.zalo-config` (cùng thư mục) và điền giá trị thật.
+# `.zalo-config` PHẢI được gitignore — KHÔNG BAO GIỜ commit App Secret / token.
+#
+# Lấy giá trị: xem SKILL.md.
+#   1. App ID + App Secret: developers.zalo.me → app của bạn → Thông tin ứng dụng.
+#   2. OA ID: Official Account → Thiết lập chung.
+#   3. REFRESH_TOKEN: để trống — chạy `python3 zalo_oa.py <file> exchange-code <CODE>`
+#      để lấy từ OAuth code (helper tự điền, rồi tự xoay mỗi lần refresh).
+#   4. HANDOFF_USER_ID: người nhận nhắn OA 1 tin → `python3 zalo_oa.py <file> recent`.
+ZALO_APP_ID=1234567890
+ZALO_APP_SECRET=replace_me_app_secret
+ZALO_OA_ID=9876543210
+ZALO_REFRESH_TOKEN=
+ZALO_HANDOFF_USER_ID=
